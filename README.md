@@ -1,4 +1,4 @@
-# LangChain-LLaMA-Graph-Server
+# LLM-API-Server
 
 A Flask-based API that leverages LangGraph to intelligently route text queries to either a LLaMA or OpenAI provider based on content type. Code-related queries are directed to LLaMA, while others go to OpenAI, with LLaMA follow-ups rerouted to OpenAI. The application is containerized with Docker for seamless deployment.
 
@@ -37,8 +37,8 @@ langchain-llama-graph-server/
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/jayahariv/langchain-llama-graph-server.git
-   cd langchain-llama-graph-server
+   git clone https://github.com/jayahariv/llm-api-server.git
+   cd llm-api-server
    ```
 
 2. **Set Up Environment Variables**:
