@@ -1,6 +1,6 @@
 # LLM-API-Server
 
-A Flask-based API that leverages LangGraph to intelligently route text queries to either a LLaMA or OpenAI provider based on content type. Code-related queries are directed to LLaMA, while others go to OpenAI, with LLaMA follow-ups rerouted to OpenAI. The application is containerized with Docker for seamless deployment.
+A Flask-based API that leverages LangGraph to intelligently route text queries to either a LLaMA or OpenAI provider based on content type. Code related queries are directed to LLaMA, while others go to OpenAI, with LLaMA follow-ups rerouted to OpenAI. The application is containerized with Docker for seamless deployment.
 
 ## Features
 
